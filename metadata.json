@@ -1,0 +1,6 @@
+{
+  "name": "ClickPod",
+  "description": "Classic click-wheel music player crafted for 3.2-inch displays with Spotify OAuth library sync, local audio library support, and real-time synced lyrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
